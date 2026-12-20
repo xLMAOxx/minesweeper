@@ -1,0 +1,40 @@
+@import url('{{ route("font.css", $font->slug) }}');
+
+body{
+   
+    font-family: 'inter', sans-serif;
+   background-color: #a5c1d6;
+background-image:  radial-gradient(25% 50%, #6a95ba 98%, transparent), 
+radial-gradient(25% 50%, #a5c1d6 98%, transparent), 
+repeating-conic-gradient(#6a95ba 0 25%, #a5c1d6 0 50%);
+background-position: 54px 0, 0 0, 0 0;
+background-size: 108px 54px, 108px 54px, 108px 108px;
+}
+.game-menu{
+height: 30em;
+  width: 30em;
+  margin: 5em 0 0 10em;
+  display: grid;
+  grid-template-columns: 50% 50%;
+  grid-template-rows: 10% 90%;
+  background-color: #0f222f;
+}
+.gm-item{
+    background-color: #A4A5A3;
+    margin: 1em;
+}
+#mine-count{
+     margin-bottom: 0.5em;
+}
+#time{
+    margin-bottom: 0.5em;
+}
+
+.game-board{
+display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  grid-template-rows: repeat(10, 1fr);
+  grid-column-start: 1;
+  grid-column-end: 3;
+  margin-top: 0.5em;
+}
